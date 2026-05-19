@@ -1,0 +1,1 @@
+ C:\Users\thlab\.conda\envs\VIZ\python.exe  haptic_control_gui.py
